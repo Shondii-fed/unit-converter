@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: #fff;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.app-container {
+    width: 550px;
+    height: 729px;
+    font-family: 'Arial', sans-serif;
+    background-color: #1f2937;
+    background-size: 550px 729px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    outline-color: #1f2937;
+    outline-style: solid;
+    outline-width: 8px;
+}
+
+.hero {
+    width: 550px;
+    height: 285px;
+    background-color: #6943ff;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+}
+
+#input-value {
+    display: block;
+    margin: 25px auto;
+    width: 117px;
+    height: 83px;
+    border-radius: 5px;
+    border: 1px solid #b295ff;
+    font-size: 2.5rem;
+    font-weight: bolder;
+    background-color: #6943ff;
+    color: #fff;
+    text-align: center;
+}
+
+#convert-btn {
+    background-color: lightgray;
+    color: #3d3d3d;
+    border: none;
+    margin: 10px auto;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+#convert-btn:hover {
+    background-color: #b295ff;
+    color: #fff;
+    scale: 1.05;
+    transition: background-color 0.3s ease, color 0.3s ease, scale 0.3s ease;
+}
+
+#convert-btn:active {
+    background-color: #6943ff;
+    color: #fff;
+    scale: 0.95;
+    transition: background-color 0.1s ease, color 0.1s ease, scale 0.1s ease;
+}
+
+.results-container {
+    width: 500px;
+    height: 108.57px;
+    background-color: #273549;
+    border-radius: 10px;
+    margin: 16px auto;
+    padding: 20px;
+}
+
+#length-container {
+    margin-top: 40px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin: 10px 0;
+    color: #ccc1ff;
+}
+
+p {
+    font-size: 1rem;
+    margin: 5px 0;
+    color: #fff;
+}
